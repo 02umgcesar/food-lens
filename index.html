@@ -22,6 +22,16 @@
     h3 { margin-top: 0; text-align: center;}
     #search { width: 100%; padding: 10px; font-size: 16px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
     .letter { font-weight: 700; color: #999; margin: 14px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #eee; }
+    [hidden] { display: none !important; }
+    #starters { display: flex; flex-wrap: wrap; gap: 8px; }
+    #starters button { width: auto; margin: 0; padding: 8px 12px; font-size: 14px; background: #eee; color: #222; }
+    #starters button:disabled { color: #999; }
+    #messages p { padding: 10px 12px; border-radius: 8px; margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    #messages .question { background: #222; color: #fff; margin-left: 40px; }
+    #messages .answer { background: #f0f0ee; margin-right: 40px; }
+    #ask-form { display: flex; gap: 8px; margin-top: 12px; }
+    #question { flex: 1; min-width: 0; padding: 10px; font-size: 16px; border: 1px solid #ddd; border-radius: 8px; }
+    #ask-form button { width: auto; margin: 0; }
     #dishes ul { columns: 2; padding-left: 18px; margin: 0; text-transform: capitalize; }
   </style>
 </head>
@@ -37,6 +47,20 @@
   </div>
 
   <div class="card" id="result" hidden></div>
+
+  <div class="card" id="chat" hidden>
+    <h3 id="chat-title"></h3>
+    <div id="starters">
+      <button type="button">What's in it?</button>
+      <button type="button">How do I make it?</button>
+      <button type="button">Where does it come from?</button>
+    </div>
+    <div id="messages" aria-live="polite"></div>
+    <form id="ask-form">
+      <input id="question" maxlength="500" placeholder="Ask a question" aria-label="Your question" autocomplete="off">
+      <button>Ask</button>
+    </form>
+  </div>
 
   <div class="card">
     <h3>Dishes I can recognize</h3>
@@ -60,6 +84,7 @@
     preview.style.display = "block";
     button.disabled = false;
     result.hidden = true;
+    closeChat();
   });
 
   button.addEventListener("click", async () => {
@@ -67,6 +92,8 @@
     form.append("file", fileInput.files[0]);
     button.disabled = true;
     button.textContent = "Identifying…";
+    fileInput.disabled = true;  // so the photo can't change while it's being identified
+    closeChat();
 
     try {
       const res = await fetch("/predict", { method: "POST", body: form });
@@ -84,6 +111,7 @@
             <tr><td>Carbs</td><td>${n.carbs_g} g</td></tr>
             <tr><td>Fat</td><td>${n.fat_g} g</td></tr>
           </table>`;
+        openChat(data.prediction);
       } else {
         result.innerHTML = `<h2>Not recognized</h2>
           <p class="muted">This doesn't look like one of the 101 dishes I know.</p>`;
@@ -95,7 +123,76 @@
     result.hidden = false;
     button.disabled = false;
     button.textContent = "Identify dish";
+    fileInput.disabled = false;
   });
+
+  // --- Ask questions about the recognized dish ---
+  const chat = document.getElementById("chat");
+  const messages = document.getElementById("messages");
+  const askForm = document.getElementById("ask-form");
+  const questionInput = document.getElementById("question");
+  const starters = document.querySelectorAll("#starters button");
+  let chatDish = null;
+  let chatId = 0;  // goes up with every new chat, so late answers to an old one are ignored
+
+  function setAsking(asking) {
+    for (const b of [...starters, askForm.querySelector("button")]) b.disabled = asking;
+  }
+
+  function closeChat() {
+    chatId++;
+    chat.hidden = true;
+    messages.replaceChildren();
+    questionInput.value = "";
+    setAsking(false);
+  }
+
+  function openChat(dish) {
+    chatDish = dish;
+    document.getElementById("chat-title").textContent = `Ask about ${dish.replaceAll("_", " ")}`;
+    chat.hidden = false;
+  }
+
+  function addMessage(text, kind) {
+    const p = document.createElement("p");
+    p.className = kind;
+    p.textContent = text;  // not innerHTML, so text can't run as code
+    messages.append(p);
+    return p;
+  }
+
+  async function sendQuestion(question) {
+    const id = chatId;
+    setAsking(true);
+    addMessage(question, "question");
+    const reply = addMessage("Thinking…", "answer muted");
+    let text;
+    try {
+      const res = await fetch("/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ dish: chatDish, question }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.detail);
+      text = data.answer;
+      reply.className = "answer";
+    } catch (err) {
+      text = `Sorry, that didn't work. ${err.message}`;
+    }
+    if (id !== chatId) return;
+    reply.textContent = text;
+    setAsking(false);
+  }
+
+  askForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const question = questionInput.value.trim();
+    if (!question || askForm.querySelector("button").disabled) return;
+    questionInput.value = "";
+    sendQuestion(question);
+  });
+  for (const b of starters) b.addEventListener("click", () => sendQuestion(b.textContent));
 
   // --- Browse / search the dishes the model knows ---
   const search = document.getElementById("search");

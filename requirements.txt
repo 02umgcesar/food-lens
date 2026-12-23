@@ -3,3 +3,7 @@ torchvision
 pillow
 fastapi[standard]
 transformers
+langchain
+langchain-ollama
+langchain-chroma 
+pandas

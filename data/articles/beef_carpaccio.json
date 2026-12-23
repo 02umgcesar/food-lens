@@ -1,0 +1,18 @@
+{
+  "dish": "beef_carpaccio",
+  "title": "Carpaccio",
+  "match": "exact",
+  "url": "https://en.wikipedia.org/wiki/Carpaccio",
+  "revision": 1374797762,
+  "license": "CC BY-SA 4.0",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Carpaccio is a dish of meat or fish (such as beef, veal, venison, salmon or tuna), thinly sliced or pounded thin, and served raw, typically as an appetiser. It was invented in 1950 by Giuseppe Cipriani, founder of Harry's Bar in Venice, Italy, and popularised during the second half of the twentieth century. The beef was served with lemon, olive oil and white truffle or Parmesan cheese. Later, the term was extended to dishes containing other raw meats or fish, thinly sliced and served with lemon or vinegar, olive oil, salt and ground pepper."
+    },
+    {
+      "heading": "History",
+      "text": "The dish, based on the Piedmont speciality carne cruda alla piemontese, was invented in 1950 by Cipriani, who originally prepared the dish for countess Amalia Nani Mocenigo when he learned that her doctors had recommended that she eat raw meat. The dish was named carpaccio after Vittore Carpaccio, the Venetian painter known for the characteristic red and white tones of his work. Cipriani was reportedly inspired by Carpaccio's red-and-white paintings because of the major exhibit of the artist's work that took place in the Doge's Palace at the time."
+    }
+  ]
+}
