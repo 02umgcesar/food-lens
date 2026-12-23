@@ -1,0 +1,29 @@
+{
+  "dish": "edamame",
+  "title": "Salted Edamame",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Edamame",
+    "https://health.clevelandclinic.org/recipe-steamed-edamame"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Serves 4 as a snack. Takes about 10 minutes."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 450 g (1 lb) edamame (young soybeans) in their pods, fresh or frozen\n- 1 tablespoon salt, for the water\n- Coarse or flaky salt, for sprinkling"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Bring a large pot of water to a boil and add the tablespoon of salt.\n2. Add the edamame and boil until the beans are tender but still firm, about 3 to 5 minutes.\n3. Drain well.\n4. Sprinkle with coarse salt and serve warm or cold.\n5. To eat, squeeze the beans out of the pods. Don't eat the pods."
+    },
+    {
+      "heading": "Notes",
+      "text": "For a garlic version, toss the drained pods with a little hot oil and minced garlic."
+    }
+  ]
+}

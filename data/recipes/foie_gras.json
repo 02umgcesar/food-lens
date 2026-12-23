@@ -1,0 +1,24 @@
+{
+  "dish": "foie_gras",
+  "title": "Pan-Seared Foie Gras",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Foie_gras"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Serves 4 as a starter. Foie gras is the fattened liver of a duck or goose."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 4 slices raw duck foie gras, about 2 cm (¾ inch) thick, well chilled\n- Salt and black pepper\n- 4 slices brioche or other bread, toasted (contains wheat, and brioche contains egg and butter)\n- 2 tablespoons balsamic or sherry vinegar\n- 2 tablespoons fig jam or honey"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Keep the slices in the fridge until the last minute, because they soften fast.\n2. Lightly score one side of each slice and season with salt and pepper.\n3. Heat a dry frying pan until very hot. Don't add oil, as the liver releases plenty of fat.\n4. Sear the slices until deep golden brown, about 30 to 60 seconds on each side, and until cooked through to your liking.\n5. Rest them on paper towels for a minute.\n6. Pour off most of the fat, add the vinegar and jam to the pan, and stir for 30 seconds to make a sauce.\n7. Serve the foie gras on the toast with the sauce spooned over."
+    }
+  ]
+}

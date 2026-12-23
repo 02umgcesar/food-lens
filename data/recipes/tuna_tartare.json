@@ -1,0 +1,28 @@
+{
+  "dish": "tuna_tartare",
+  "title": "Tuna Tartare",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Tartare"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Serves 4 as a starter. The fish is served raw."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 400 g (14 oz) very fresh tuna sold for eating raw (often labeled sushi-grade)\n- 1 tablespoon soy sauce (contains soy and wheat)\n- 1 tablespoon lime juice\n- 2 teaspoons sesame oil\n- 1 tablespoon finely chopped chives or scallion\n- 1 ripe avocado, diced\n- 1 teaspoon toasted sesame seeds\n- Salt and black pepper\n- Crackers or toast, for serving (contain wheat)"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Chill the tuna in the freezer for about 15 minutes, so it's easier to cut.\n2. Cut it into small, even cubes with a sharp knife.\n3. Just before serving, mix the tuna with the soy sauce, lime juice, sesame oil and chives. Season to taste.\n4. Spoon the avocado onto plates and pile the tuna on top.\n5. Sprinkle with sesame seeds and serve right away with crackers or toast."
+    },
+    {
+      "heading": "Notes",
+      "text": "Raw fish can carry parasites and bacteria. Ask your fishmonger for tuna meant to be eaten raw, and keep it cold. Pregnant people, young children, older adults and people with weak immune systems are advised to avoid raw fish."
+    }
+  ]
+}

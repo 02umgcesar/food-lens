@@ -1,15 +1,19 @@
 # main.py
 import io
+import httpx
+import ollama
 import torch
 import torch.nn.functional as F
 from PIL import Image
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
+from pydantic import BaseModel, Field
 from torchvision import transforms
 from torchvision.models import efficientnet_v2_s
 from transformers import CLIPModel, CLIPProcessor
 
 from helper_functions import load_json, parse_class_name
+from rag import ask
 
 
 app = FastAPI()
@@ -91,9 +95,31 @@ def predict(file: UploadFile = File(...)):
                                    "fat_g": n["fat"]}}
 
 
+class Question(BaseModel):
+    dish: str
+    question: str = Field(max_length=500)
+
+
+# "def", not "async def": ask() is slow, so FastAPI runs it in a separate thread
+@app.post("/ask")
+def ask_question(body: Question):
+    dish = parse_class_name(body.dish)
+    question = body.question.strip()
+    if dish not in class_names:
+        raise HTTPException(404, "Class not found")
+    if not question:
+        raise HTTPException(400, "Please enter a question")
+    try:
+        return {"answer": ask(question, dish)}
+    except (ConnectionError, httpx.TransportError, ollama.ResponseError) as err:
+        print(f"Ollama error: {err!r}")
+        raise HTTPException(503, "The question service isn't available. Is Ollama running?")
+
+
 @app.get("/")
 def home():
-    return FileResponse("index.html")
+    # no-cache: browsers check for a newer page every time instead of reusing an old copy
+    return FileResponse("index.html", headers={"Cache-Control": "no-cache"})
 
 
 @app.get("/get-all-classes")
