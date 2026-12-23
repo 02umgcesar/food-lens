@@ -1,0 +1,22 @@
+{
+  "dish": "cannoli",
+  "title": "Cannoli",
+  "match": "exact",
+  "url": "https://en.wikipedia.org/wiki/Cannoli",
+  "revision": 1384608829,
+  "license": "CC BY-SA 4.0",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Cannoli are Sicilian pastries consisting of a tube-shaped shell of pastry dough, filled with a sweet and creamy filling containing ricotta cheese. Their size ranges from 9 to 20 centimetres (3+1⁄2 to 8 in). In mainland Italy, the food is commonly known as cannolo siciliano (lit. 'Sicilian cannoli').\nIn culinary traditions across Sicily, regional variations in cannoli fillings reflect local preferences and ingredient availability. In Palermo, cannoli are decorated with candied orange zest, adding a citrusy sweetness to the ricotta filling. In Catania, chopped pistachios are favored, adding a distinctive nutty flavor and texture. Ramacca is known for its purple artichokes, which also feature as filling in some cannoli recipes."
+    },
+    {
+      "heading": "Etymology",
+      "text": "Italian cannolo and Sicilian cannolu is originally a diminutive noun meaning 'little tube', from canna, 'cane' or 'tube'."
+    },
+    {
+      "heading": "History",
+      "text": "Some food historians place the origins of cannoli in 827–1091 in Caltanissetta, Sicily, by the concubines of princes looking to capture their attention. This period marks the Arab rule of the island, known then as the Emirate of Sicily, giving rise to the theory that the etymology stemmed from the Arabic word qanawāt, 'tubes', in reference to their tube-shaped shells. During this time, the Arabs influenced Sicilian baking with the introduction of candied fruits, pistachios, and cinnamon. They also introduced the technique of combining nuts and fruits with sugar and honey.\nGaetano Basile claims that cannoli come from the Palermo and Messina areas and were historically prepared as a treat during Carnival season. The dessert eventually became a year-round staple in Sicily.\nSalvatore Farina argues, that, \"cannolo is a word of Latin origin – canneolus – and means the joint of a reed or cane, the artisan instrument used to roll the dough that was fried to make the characteristic shell, later filled with ricotta cream.\" Farina continues, \"Probably, long ago, in the wild days of the Saturnali and the old style Carnival, street sellers prepared cannoli in the noisy and crowded public squares, filling the shell with a ricotta and honey cream. This is a confection that comes in natural portions, ideal for eating outside just as one does today with an ice cream cone.\"\nSome similar desserts in Middle Eastern tradition include \"Zaynab's fingers\" (أصابع زينب), which are filled with nuts, and qanawāt (قنوات), deep-fried dough tubes filled with various sweets, which were a popular pastry."
+    }
+  ]
+}

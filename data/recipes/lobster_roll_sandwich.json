@@ -1,0 +1,28 @@
+{
+  "dish": "lobster_roll_sandwich",
+  "title": "Lobster Roll",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Lobster_roll"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Makes 4 cold, Maine-style rolls with mayonnaise. The Connecticut style is served warm with melted butter instead."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 450 g (1 lb) cooked lobster meat, in bite-size pieces\n- 4 tablespoons mayonnaise (contains egg)\n- 1 tablespoon lemon juice\n- 1 stalk celery, finely diced (optional)\n- 1 tablespoon chopped chives or scallion (optional)\n- Salt and black pepper\n- 4 split-top hot dog buns (contain wheat)\n- 2 tablespoons soft butter, for the buns"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Pat the lobster meat dry and chill it.\n2. Mix the mayonnaise, lemon juice, celery and chives in a bowl.\n3. Gently fold in the lobster, and season with salt and pepper.\n4. Butter the outside of the buns and toast them in a pan over medium heat until golden.\n5. Fill the buns with the lobster and serve right away."
+    },
+    {
+      "heading": "Notes",
+      "text": "For a warm Connecticut-style roll, skip the mayonnaise and celery. Warm the lobster gently in 6 tablespoons of melted butter with the lemon juice, then fill the buns."
+    }
+  ]
+}

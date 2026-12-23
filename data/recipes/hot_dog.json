@@ -1,0 +1,24 @@
+{
+  "dish": "hot_dog",
+  "title": "Classic Hot Dog",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Hot_dog"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Makes 4. Takes about 10 minutes."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 4 hot dog sausages (frankfurters), made of beef, pork or a mix\n- 4 hot dog buns (contain wheat)\n- Mustard\n- Ketchup\n- Pickle relish\n- 1 small onion, finely chopped\n- Optional: sauerkraut, chili or shredded cheese"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. To boil: put the sausages in simmering water and heat until steaming hot all the way through, about 5 minutes.\n2. Or to grill: cook over medium heat, turning often, until browned and steaming hot, about 5 to 7 minutes.\n3. Toast the buns lightly, cut side down, if you like.\n4. Put a sausage in each bun.\n5. Top with mustard, ketchup, relish and onion."
+    }
+  ]
+}

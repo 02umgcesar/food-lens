@@ -1,0 +1,33 @@
+{
+  "dish": "red_velvet_cake",
+  "title": "Red Velvet Cake with Cream Cheese Frosting",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Red_velvet_cake",
+    "https://nmaahc.si.edu/sites/default/files/files/nmaahc_juneteenth_recipes_red-velvet-cake.pdf"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Makes one two-layer 20 cm (8 inch) cake."
+    },
+    {
+      "heading": "Ingredients: Cake",
+      "text": "- 2½ cups (300 g) cake flour (wheat)\n- 2 tablespoons unsweetened cocoa powder\n- 1 teaspoon baking soda\n- ½ teaspoon salt\n- ½ cup (115 g) soft butter\n- 1½ cups (300 g) sugar\n- 2 eggs\n- 1 teaspoon vanilla extract\n- 1 to 2 tablespoons red food coloring\n- 1 cup (240 ml) buttermilk\n- 1 tablespoon white vinegar"
+    },
+    {
+      "heading": "Ingredients: Frosting",
+      "text": "- 225 g (8 oz) cream cheese\n- ½ cup (115 g) soft butter\n- 3 cups (360 g) powdered sugar\n- 1 teaspoon vanilla extract"
+    },
+    {
+      "heading": "Procedure: Cake",
+      "text": "1. Heat the oven to 175 °C (350 °F). Grease two 20 cm (8 inch) cake pans and line them with baking paper.\n2. Whisk the flour, cocoa, baking soda and salt together.\n3. In a large bowl, beat the butter and sugar until pale and fluffy, then beat in the eggs one at a time.\n4. Mix in the vanilla and food coloring.\n5. Add the flour mixture and the buttermilk in turns, starting and ending with the flour. Stir in the vinegar.\n6. Divide between the pans and bake for about 25 to 30 minutes, until a toothpick comes out clean.\n7. Cool completely before frosting."
+    },
+    {
+      "heading": "Procedure: Frosting",
+      "text": "1. Beat the cream cheese and butter until smooth.\n2. Beat in the powdered sugar and vanilla.\n3. Spread between the layers, then over the top and sides."
+    }
+  ]
+}

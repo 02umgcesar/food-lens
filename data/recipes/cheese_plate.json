@@ -1,0 +1,28 @@
+{
+  "dish": "cheese_plate",
+  "title": "Cheese Plate",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Cheese"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Serves 6 as a starter. No cooking needed."
+    },
+    {
+      "heading": "Ingredients: Cheeses",
+      "text": "- 150 g (5 oz) hard cheese, such as mature Cheddar or Comté\n- 150 g (5 oz) soft cheese, such as Brie or Camembert\n- 150 g (5 oz) blue cheese, such as Stilton or Roquefort\n- 150 g (5 oz) goat cheese"
+    },
+    {
+      "heading": "Ingredients: Accompaniments",
+      "text": "- Crackers and sliced baguette (contain wheat)\n- 1 bunch grapes\n- A handful of nuts, such as walnuts or almonds\n- Celery sticks\n- Chutney, honey or fig jam"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Take the cheeses out of the fridge 30 to 60 minutes before serving, so their flavor opens up.\n2. Arrange the cheeses on a board with space between them, from mildest to strongest.\n3. Cut a few slices of the hard cheese and leave the soft ones whole.\n4. Give each cheese its own knife, so the blue doesn't flavor the others.\n5. Fill the gaps with grapes, nuts and celery, and put the chutney or honey in a small bowl.\n6. Serve with the crackers and bread."
+    }
+  ]
+}

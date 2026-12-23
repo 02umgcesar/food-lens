@@ -1,0 +1,25 @@
+{
+  "dish": "sashimi",
+  "title": "Sashimi",
+  "url": "https://en.wikibooks.org/wiki/Cookbook:Sashimi",
+  "revision": 4509056,
+  "license": "CC BY-SA 4.0",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Sashimi is raw meat, sliced very thin. It is typically served with onigiri or sushi. Although the meat used is usually a kind of fish, beef can also be used."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- Fresh fish fillet (e.g. salmon, tuna, etc.)"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Slice fish as thinly as possible across the grain to keep it tender, like you would a steak."
+    },
+    {
+      "heading": "Notes, tips, and variations",
+      "text": "- Since the fish is raw, it is important that it be as fresh as possible.\n- Some people avoid freshwater fish (e.g. freshwater eel, salmon) entirely for sashimi, because they may contain parasites that do not live in saltwater.\n- Eel's blood contains a toxin, and eel needs to be cooked to break down the toxin."
+    }
+  ]
+}
