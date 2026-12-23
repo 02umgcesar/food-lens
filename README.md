@@ -2,13 +2,14 @@
 
 Upload a photo of a dish and Food Lens tells you **what it is** and its **nutrition per 100 g** (calories, protein, carbs, fat). It recognizes **101 dishes** from the [Food-101](https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/) dataset, from pizza and ramen to tiramisu, and **says "Not recognized"** for photos that aren't one of them, like a dog, a chainsaw or a cup of coffee.
 
-It runs locally as a FastAPI app with a simple web page.
+Once it recognizes a dish, you can **ask questions about it**, like "What's in it?" or "How do I make it?". Everything runs locally: a FastAPI app with a simple web page, and Llama 3.2 for the answers.
 
 ## Features
 
 - **Dish recognition:** a fine-tuned EfficientNetV2-S image classifier (101 classes, **91.4% test accuracy** on the full Food-101 test set)
 - **Nutrition lookup:** calories, protein, carbs and fat per 100 g for every dish
 - **Rejects photos it doesn't know:** four filters stop the model from forcing a label onto non-food photos or unfamiliar dishes
+- **Ask about the dish:** Llama 3.2 answers from an article and a recipe saved for each of the 101 dishes (RAG)
 - **Browse and search:** a live search over all 101 dishes, grouped alphabetically, so you can check whether a food is supported
 
 ## How it works
@@ -30,6 +31,14 @@ A classifier trained on 101 dishes always picks one of them, even for a photo of
 - The **centroid check** compares the photo to the average "fingerprint" of each dish's training photos.
 - The **confidence check** drops answers the model is unsure about.
 - **CLIP** (OpenAI's general-purpose image–text model) adds a second opinion from a model that knows what apples, golf balls and coffee look like.
+
+## How the chat works
+
+```
+question + dish ─► search that dish's passages (Chroma) ─► passages + question ─► Llama 3.2 ─► answer
+```
+
+The articles and recipes are split into about 1,900 passages and embedded with `mxbai-embed-large`. For each question, the app takes the 4 best-matching passages **for the recognized dish**, plus the recipe's ingredients. Llama is told to answer only from those, or say it doesn't have the information.
 
 ## Results
 
@@ -77,6 +86,7 @@ What made the biggest difference:
 - **Similar-looking dishes get mixed up.** For example, ramen and pho (both noodle soups in a bowl), or hamburger and steak.
 - **Only 101 dishes.** About 4 in 10 photos of other dishes (bagel, croissant, kimchi…) still get labeled as a similar known dish instead of being rejected.
 - **Nutrition is an average per 100 g** for each dish type, not an estimate for the specific plate or portion in the photo.
+- **The chat can miss details, so don't rely on it for allergies.** It also has no memory: each question is answered on its own.
 - **Food-101's training labels are noisy.** The dataset authors deliberately left some mislabeled training images in.
 
 ## Project structure
@@ -84,11 +94,16 @@ What made the biggest difference:
 ```
 food-lens/
 ├── main.py                        # FastAPI app: model loading, the four filters and the endpoints
+├── rag.py                         # Answers questions with Llama 3.2
+├── vector.py                      # Loads the articles and recipes into Chroma, and searches them
 ├── helper_functions.py            # JSON loading and dish-name parsing
-├── index.html                     # Web page (upload, results and dish search)
+├── index.html                     # Web page (upload, results, chat and dish search)
 ├── effnetv2s_101_384 (91%).pt     # Fine-tuned EfficientNetV2-S weights (~82 MB)
 ├── centroids.pt                   # Average feature "fingerprint" per dish and the similarity threshold
 ├── requirements.txt
+├── data/
+│   ├── articles/                  # One article per dish
+│   └── recipes/                   # One recipe per dish
 └── JSON/
     ├── class_names.json           # The 101 dishes, in torchvision's order
     ├── nutrition.json             # Nutrition per 100 g for each dish
@@ -97,14 +112,19 @@ food-lens/
 
 ## Run it locally
 
-Requires Python 3.12.
+Requires Python 3.12 and [Ollama](https://ollama.com/download), which needs to be running for the chat.
 
 ```bash
 python3 -m pip install -r requirements.txt
+ollama pull llama3.2
+ollama pull mxbai-embed-large
+python3 vector.py      # loads the articles and recipes (takes a few minutes the first time)
 fastapi dev main.py
 ```
 
 Then open **http://127.0.0.1:8000**. The first start downloads the CLIP model (about 600 MB) from Hugging Face.
+
+If you change anything in `data/`, run `python3 vector.py` again and restart the app.
 
 ## API
 
@@ -112,6 +132,7 @@ Then open **http://127.0.0.1:8000**. The first start downloads the CLIP model (a
 |---|---|
 | `GET /` | The web page |
 | `POST /predict` | Upload an image and get `{"prediction": "ramen", "nutrition_per_100g": {...}}` or `{"prediction": null, "message": "Not recognized"}` |
+| `POST /ask` | Send `{"dish": "ramen", "question": "What's in it?"}` and get `{"answer": "..."}` |
 | `GET /get-all-classes` | List of all 101 supported dishes |
 | `GET /get-class/{name}` | Check whether a dish is supported (e.g. `/get-class/apple pie` → `apple_pie`) |
 
@@ -123,3 +144,6 @@ Interactive API docs are at **http://127.0.0.1:8000/docs**.
 - **EfficientNetV2-S:** Tan & Le, *EfficientNetV2: Smaller Models and Faster Training*, ICML 2021; pretrained weights from [torchvision](https://pytorch.org/vision/stable/models.html)
 - **CLIP:** OpenAI, [`openai/clip-vit-base-patch16`](https://huggingface.co/openai/clip-vit-base-patch16)
 - **Nutrition:** [USDA FoodData Central](https://fdc.nal.usda.gov/) (FNDDS, SR Legacy and Branded Foods; public domain) for 97 dishes. Carpaccio, croque madame, poutine and takoyaki use [Open Food Facts](https://world.openfoodfacts.org/) data, licensed under the ODbL.
+- **Articles:** Wikipedia (CC BY-SA 4.0)
+- **Recipes:** mostly the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) (CC BY-SA 4.0), plus a few public-domain ones. Eight were written for this project because no free recipe was found, and haven't been kitchen-tested. Each file in `data/` lists its source and license.
+- **Chat:** [Llama 3.2](https://ollama.com/library/llama3.2) and [mxbai-embed-large](https://ollama.com/library/mxbai-embed-large), run with [Ollama](https://ollama.com/)
