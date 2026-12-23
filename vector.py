@@ -66,7 +66,9 @@ def sync(documents):
     new = [d for i, d in current.items() if i not in stored]
     old = list(stored - current.keys())
     if new:
-        vector_store.add_documents(new)
+        for i in range(0, len(new), 200):  # in batches, so an interruption doesn't lose everything
+            vector_store.add_documents(new[i:i + 200])
+            print(f"embedded {min(i + 200, len(new))} of {len(new)}", flush=True)
     if old:
         vector_store.delete(ids=old)
     print(f"{len(current)} passages ready ({len(new)} added, {len(old)} removed)")

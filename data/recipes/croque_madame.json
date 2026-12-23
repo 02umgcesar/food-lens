@@ -1,0 +1,29 @@
+{
+  "dish": "croque_madame",
+  "title": "Croque Monsieur",
+  "url": "https://en.wikibooks.org/wiki/Cookbook:Croque_Monsieur",
+  "revision": 4628600,
+  "license": "CC BY-SA 4.0",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "A croque-monsieur is a French sandwich made of ham, Gruyère cheese, French bread, and Dijon mustard. Croquer means \"to crunch\" in French, so the name literally translates to \"crunch-mister.\""
+    },
+    {
+      "heading": "Ingredients: Béchamel sauce",
+      "text": "- 12 g (1 tablespoon) butter\n- 12 g (1 tablespoon) flour\n- 125 ml (½ cup) milk\n- 1 tsp Dijon mustard\n- 1 pinch of ground nutmeg (optional)\n- Salt to taste\n- Pepper to taste"
+    },
+    {
+      "heading": "Ingredients: Sandwich",
+      "text": "- 2 slices of crusty bread\n- 2 slices of ham\n- 2 slices of cheese, such as gruyère\n- 1 egg (for croque madame)"
+    },
+    {
+      "heading": "Procedure: Béchamel sauce",
+      "text": "1. Melt the butter in a small saucepan.\n2. Add the flour and stir over a medium heat until blended.\n3. Gradually add the milk, whisking continuously into a smooth sauce.\n4. Simmer gently for 2–3 minutes until the sauce has thickened.\n5. Mix in the mustard, nutmeg, salt, and pepper. Set aside."
+    },
+    {
+      "heading": "Procedure: Sandwich",
+      "text": "1. Preheat a grill to high. Lightly toast the bread on both sides under the grill.\n2. Arrange slices of ham and cheese on each slice of bread, then top with béchamel sauce.\n3. Place back under the grill to brown the béchamel and melt the cheese until golden brown and delicious.\n4. Serve hot."
+    }
+  ]
+}

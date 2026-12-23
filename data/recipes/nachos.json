@@ -1,0 +1,21 @@
+{
+  "dish": "nachos",
+  "title": "Nachos",
+  "url": "https://en.wikibooks.org/wiki/Cookbook:Nachos",
+  "revision": 4515180,
+  "license": "CC BY-SA 4.0",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Nachos are a dish of tortilla chips served hot with cheese and various toppings."
+    },
+    {
+      "heading": "Ingredients",
+      "text": "- 12 ounces (~350 g) tortilla chips\n- 1 pound (450 g) cheddar cheese, grated\n- ⅓ cup chopped canned peeled green chiles (optional)\n- ½ cup chopped onion (optional)"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Preheat the oven to 400°F (200°C). Lay the tortilla chips on a cookie sheet.\n2. Toss together the cheese, chilies, and onion, and sprinkle over the tortilla chips.\n3. Bake for about 2 minutes until the cheese has melted.\n4. Serve hot."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "dish": "club_sandwich",
+  "title": "Club Sandwiches",
+  "url": "https://www.gutenberg.org/ebooks/65061",
+  "source": "The Boston Cooking-School Cook Book (Fannie Merritt Farmer, 1906)",
+  "license": "Public domain in the USA (published 1906)",
+  "note": "The book gives this recipe in prose. The ingredient list was drawn from it.",
+  "sections": [
+    {
+      "heading": "Ingredients",
+      "text": "- Slices of bread\n- Thin slices of cooked bacon\n- Slices of cold roast chicken\n- Mayonnaise dressing"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Arrange on slices of bread thin slices of cooked bacon.\n2. Cover with slices of cold roast chicken.\n3. Cover chicken with mayonnaise dressing.\n4. Cover with slices of bread."
+    }
+  ]
+}

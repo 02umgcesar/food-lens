@@ -1,0 +1,26 @@
+{
+  "dish": "eggs_benedict",
+  "title": "Eggs à la Benedict",
+  "url": "https://www.gutenberg.org/ebooks/65061",
+  "source": "The Boston Cooking-School Cook Book (Fannie Merritt Farmer, 1906)",
+  "license": "Public domain in the USA (published 1906)",
+  "note": "The book gives this recipe in prose. The ingredient list was drawn from it. A dropped egg is a poached egg.",
+  "sections": [
+    {
+      "heading": "Ingredients: Eggs Benedict",
+      "text": "- English muffins, split and toasted\n- Circular pieces of cold boiled ham\n- Eggs, dropped (poached)\n- Cream, to thin the sauce"
+    },
+    {
+      "heading": "Ingredients: Hollandaise sauce",
+      "text": "- ½ cup butter\n- ½ tablespoon vinegar or 1 tablespoon lemon juice\n- Yolks of 2 eggs\n- ¼ teaspoon salt\n- Few grains cayenne"
+    },
+    {
+      "heading": "Procedure: Eggs Benedict",
+      "text": "1. Split and toast English muffins.\n2. Sauté circular pieces of cold boiled ham, and place these over the halves of muffins.\n3. Arrange on each a dropped (poached) egg.\n4. Pour around Hollandaise sauce, diluted with cream to make of such consistency to pour easily."
+    },
+    {
+      "heading": "Procedure: Hollandaise sauce",
+      "text": "1. Divide the butter in three pieces. Put one piece in a saucepan with the vinegar or lemon juice and the egg yolks.\n2. Place the saucepan in a larger one containing boiling water, and stir constantly with a wire whisk.\n3. Add the second piece of butter and, as it thickens, the third piece.\n4. Remove from the fire, and add salt and cayenne. If left over the fire a moment too long it will separate."
+    }
+  ]
+}

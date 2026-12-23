@@ -1,0 +1,18 @@
+{
+  "dish": "scallops",
+  "title": "Fried Scallops",
+  "url": "https://www.gutenberg.org/ebooks/65061",
+  "source": "The Boston Cooking-School Cook Book (Fannie Merritt Farmer, 1906)",
+  "license": "Public domain in the USA (published 1906)",
+  "note": "The book gives this recipe in prose. The ingredient list was drawn from it.",
+  "sections": [
+    {
+      "heading": "Ingredients",
+      "text": "- 1 quart scallops\n- Salt and pepper\n- Fine crumbs\n- Egg, for dipping\n- Fat, for deep frying"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Clean one quart scallops, turn into a saucepan, and cook until they begin to shrivel.\n2. Drain, and dry between towels.\n3. Season with salt and pepper, roll in fine crumbs, dip in egg, and again in crumbs.\n4. Fry two minutes in deep fat, then drain on brown paper."
+    }
+  ]
+}

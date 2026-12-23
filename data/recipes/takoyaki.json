@@ -1,0 +1,34 @@
+{
+  "dish": "takoyaki",
+  "title": "Takoyaki (Octopus Balls)",
+  "url": "",
+  "source": "Written for this project by Claude (AI). Not from a published recipe, and not kitchen-tested.",
+  "checked_against": [
+    "https://en.wikipedia.org/wiki/Takoyaki",
+    "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4762/index.html",
+    "https://www.w3.org/2020/10/TPAC/takoyaki.html"
+  ],
+  "license": "Original text for this project",
+  "sections": [
+    {
+      "heading": "Introduction",
+      "text": "Makes about 20 balls. You need a takoyaki pan, which has round molds."
+    },
+    {
+      "heading": "Ingredients: Batter",
+      "text": "- 100 g (¾ cup) wheat flour\n- 1 egg\n- 350 ml (1½ cups) cold dashi (Japanese stock, usually made with fish)\n- 1 teaspoon soy sauce (contains soy and wheat)\n- 1 pinch salt"
+    },
+    {
+      "heading": "Ingredients: Filling",
+      "text": "- 100 g (3½ oz) boiled octopus, in small cubes\n- 3 tablespoons tenkasu (tempura scraps, contain wheat)\n- 2 scallions, finely chopped\n- 1 tablespoon chopped pickled red ginger\n- Oil, for the pan"
+    },
+    {
+      "heading": "Ingredients: Toppings",
+      "text": "- Takoyaki sauce\n- Japanese mayonnaise (contains egg)\n- Aonori (seaweed flakes)\n- Bonito flakes (dried fish)"
+    },
+    {
+      "heading": "Procedure",
+      "text": "1. Beat the egg with the dashi, soy sauce and salt, then whisk in the flour to make a thin batter.\n2. Heat the takoyaki pan over medium-high heat and oil it generously.\n3. Fill the molds with batter. It's fine if they overflow a little.\n4. Put a piece of octopus in each mold, then scatter over the tenkasu, scallions and ginger.\n5. When the edges set, after 1 to 2 minutes, use a pick or skewer to turn each ball 90 degrees, tucking in the overflowing batter.\n6. Keep turning until the balls are round, golden and crisp outside, a few more minutes.\n7. Top with takoyaki sauce, mayonnaise, aonori and bonito flakes. Let them cool a little, because the middle is very hot."
+    }
+  ]
+}
